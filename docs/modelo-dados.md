@@ -13,26 +13,29 @@
 - Plataforma: local ou meio de entrega do trabalho.
 - TipoAtividadeId: guarda o Id do tipo escolhido na tabela TipoAtividade.
 - UtilizadorId: guarda o Id do utilizador a quem pertence a atividade.
-- CodigoUC: Codigo da uc a que o teste ou trabalho correspondem
+- CodigoUC: código da UC a que pertence o teste ou o trabalho.
 
 # Utilizador
 - Id: identifica cada utilizador.
 - Nome de utilizador
-- password
-- email
-- curso
+- Palavra-passe
+- Email
+- Curso
 
 # Aviso
-- id
-- email
-- data
-- messagem "Teste ou trabalho pratico"
+- Id
+- Email
+- Data
+- Mensagem: «Teste ou trabalho prático»
 - AtividadeId: guarda o Id da atividade a que este aviso pertence.
 # Agenda
+- Agenda do mês
+- Agenda semanal
+- Compromissos do dia
 
 # UnidadeCurricular
-- Código:código oficial que identifica cada UC de forma única.
-- Nome: Nome da UC a que corresponde o codigo
+- Código: código oficial que identifica cada UC de forma única.
+- Nome: nome da UC identificada pelo código.
 
 
 
