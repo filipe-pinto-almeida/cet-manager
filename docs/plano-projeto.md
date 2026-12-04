@@ -6,7 +6,7 @@ Este documento reúne as decisões confirmadas para orientar a construção prog
 
 ## Objetivo e organização
 
-Criar uma aplicação web pessoal para acompanhar as aulas do CET, registar presenças por aula, consultar faltas e horas das UCs, prever valores a receber e marcar atividades.
+Criar uma aplicação web pessoal para acompanhar as aulas do CET, registar presenças por aula, consultar faltas e horas das UCs, prever valores a receber, registar pagamentos recebidos e marcar atividades.
 
 Toda a área pessoal exige login e os dados de cada utilizador são pessoais e privados. A Agenda é a página inicial dessa área.
 
@@ -47,6 +47,8 @@ A página inicial deve ficar leve: apresenta aulas e avisos de atividades. O for
 
 - Disponibilizar uma página própria, acessível pelo menu.
 - Consultar os valores teóricos a receber, apresentados como estimativas.
+- Registar o valor e a data dos pagamentos efetivamente recebidos pelo utilizador, conforme confirmado em 04/12/2026.
+- Comparar os valores recebidos com os previstos, mantendo as duas informações distintas.
 - As fórmulas, tarifas e condições aplicáveis serão confirmadas antes de implementar os cálculos.
 
 ### Login e área pessoal
@@ -54,7 +56,7 @@ A página inicial deve ficar leve: apresenta aulas e avisos de atividades. O for
 - Exigir login para aceder a toda a área pessoal, incluindo a consulta da Agenda e das restantes páginas.
 - Apresentar a Agenda como página inicial pessoal depois do login.
 - Manter os dados de cada utilizador pessoais e privados, com isolamento entre utilizadores.
-- Associar cronogramas, presenças, faltas e atividades ao respetivo utilizador.
+- Associar cronogramas, presenças, faltas, atividades e pagamentos ao respetivo utilizador.
 - Validar a sessão e o acesso aos dados no backend, tanto na consulta como nas alterações.
 
 ### Cronogramas PDF
